@@ -1,3 +1,3 @@
 # shopy
 
-description
+ some description
